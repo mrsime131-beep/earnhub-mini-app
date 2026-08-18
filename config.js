@@ -1,0 +1,1 @@
+export default function handler(req,res){res.status(200).json({name:process.env.APP_NAME||"EarnHub Pro",adminConfigured:Boolean(process.env.ADMIN_ID),providerConfigured:Boolean(process.env.AD_PROVIDER)})}
